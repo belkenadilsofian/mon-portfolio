@@ -1,0 +1,15 @@
+{
+"chat.disableAIFeatures": true,
+"editor.formatOnSave": true,
+"editor.defaultFormatter": "esbenp.prettier-vscode",
+"editor.tabSize": 2,
+"files.eol": "\n",
+"files.insertFinalNewline": true,
+"files.trimTrailingWhitespace": true,
+"editor.codeActionsOnSave": {
+"source.fixAll.eslint": "explicit",
+"source.fixAll.stylelint": "explicit"
+},
+"css.validate": false,
+"stylelint.validate": ["css"]
+}

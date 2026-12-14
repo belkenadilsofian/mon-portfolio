@@ -1,0 +1,10 @@
+# Dépendances
+node_modules/
+# Fichiers système
+.DS_Store
+Thumbs.db
+# Éditeur : on ne partage que les réglages d’équipe
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
