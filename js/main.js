@@ -79,7 +79,7 @@ function applyTheme(theme) {
 document.documentElement.dataset.theme = theme;
 if (!themeToggle) return;
 const isLight = theme === "light";
-themeToggle.textContent = isLight ? "��" : "☀️";
+themeToggle.textContent = isLight ? "🌙" : "☀️";
 themeToggle.setAttribute("aria-label", isLight ? "Activer le thème sombre" : "Activer le thème clair");
 }
 const savedTheme = localStorage.getItem(THEME_KEY);
@@ -92,4 +92,24 @@ const nextTheme = document.documentElement.dataset.theme ===
 applyTheme(nextTheme);
 localStorage.setItem(THEME_KEY, nextTheme);
 });
+}
+
+/* ===== Apparition des sections ===== */
+const revealElements = document.querySelectorAll(".reveal");
+if ("IntersectionObserver" in window) {
+const observer = new IntersectionObserver(
+(entries) => {
+entries.forEach((entry) => {
+if (entry.isIntersecting) {
+entry.target.classList.add("reveal--visible");
+observer.unobserve(entry.target);
+}
+});
+},
+{ threshold: 0.15 },
+);
+revealElements.forEach((element) => observer.observe(element));
+} else {
+revealElements.forEach((element) =>
+element.classList.add("reveal--visible"));
 }

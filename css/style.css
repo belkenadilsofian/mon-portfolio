@@ -276,7 +276,7 @@ text-decoration: none;
 color: var(--color-accent);
 }
 @media (width >= 48rem) {
-.nav__toggle, .theme-toggle  {
+.nav__toggle{
 display: none;
 }
 .nav__menu {
@@ -285,5 +285,27 @@ display: flex;
 flex-direction: row;
 padding: 0;
 background: none;
+}
+}
+/* ===== Animations ===== */
+.reveal {
+opacity: 0;
+transform: translateY(20px);
+transition:
+opacity 0.6s ease,
+transform 0.6s ease;
+}
+.reveal--visible {
+opacity: 1;
+transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+html {
+scroll-behavior: auto;
+}
+.reveal {
+opacity: 1;
+transform: none;
+transition: none;
 }
 }
