@@ -1,26 +1,26 @@
 [
-{
-"name": "mon-portfolio",
-"description": "Ce portfolio : HTML, CSS et JavaScript vanilla, déployé avec GitHub Actions.",
-"tags": ["HTML", "CSS", "JavaScript"],
-"url": "https://github.com/"
-},
-{
-"name": "calculatrice-cli",
-"description": "Une calculatrice en ligne de commande en Python.",
-"tags": ["Python", "CLI"],
-"url": "https://github.com/"
-},
-{
-"name": "api-notes",
-"description": "Une API REST pour gérer des notes personnelles.",
-"tags": ["Node.js", "Express", "REST"],
-"url": "https://github.com/"
-},
-{
-"name": "meteo-widget",
-"description": "",
-"tags": ["JavaScript", "API"],
-"url": "https://github.com/"
-}
+  {
+    "name": "mon-portfolio",
+    "description": "Ce portfolio : HTML, CSS et JavaScript vanilla, déployé avec GitHub Actions.",
+    "tags": ["HTML", "CSS", "JavaScript"],
+    "url": "https://github.com/"
+  },
+  {
+    "name": "calculatrice-cli",
+    "description": "Une calculatrice en ligne de commande en Python.",
+    "tags": ["Python", "CLI"],
+    "url": "https://github.com/"
+  },
+  {
+    "name": "api-notes",
+    "description": "Une API REST pour gérer des notes personnelles.",
+    "tags": ["Node.js", "Express", "REST"],
+    "url": "https://github.com/"
+  },
+  {
+    "name": "meteo-widget",
+    "description": "",
+    "tags": ["JavaScript", "API"],
+    "url": "https://github.com/"
+  }
 ]
